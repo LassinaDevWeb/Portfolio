@@ -8,6 +8,8 @@ export const projects: Project[] = [
         technologies: ['React', 'Node.js', 'Express', 'SQL'],
         images: [
             '/images/Patapom/accueil.png',
+            '/images/Patapom/about.png',
+            '/images/Patapom/contact.png',
             '/images/Patapom/horaire.png',
             '/images/Patapom/Admin_horaire.png',
             '/images/Patapom/admin_para.png',
