@@ -65,7 +65,7 @@ export const HeroBio = () => {
                 <div className="relative">
                     <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl bg-gradient-to-br from-gray-50 to-gray-100">
                         <img
-                            src="/images/PXL_20231120_102437906.MP.jpg"
+                            src="/images/img_lass.png"
                             alt="Developer portrait"
                             className="w-full h-full object-cover object-center"
                         />
