@@ -29,7 +29,7 @@ export const Navbar = () => {
               </a>
             </Button>
             <Button variant="ghost" size="icon" asChild>
-              <a href="www.linkedin.com/in/lassina-traore-284204185" target="_blank" rel="noopener noreferrer">
+              <a href="https://linkedin.com/in/lassina-traore-284204185" target="_blank" rel="noopener noreferrer">
                 <Linkedin className="w-5 h-5" />
               </a>
             </Button>

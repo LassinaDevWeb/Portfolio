@@ -55,7 +55,7 @@ export const HeroBio = () => {
                             <a href="mailto:lassina-traore@hotmail.com" className="whitespace-nowrap">Envoyer un Email</a>
                         </Button>
                         <Button variant="outline" asChild className="w-full sm:w-auto">
-                            <a href="/pdf/CV_2025-11-24_Lassina_Traore.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2">
+                            <a href="/pdf/CV_2026-06-26_Lassina_Traore.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2">
                                 <FileText className="w-4 h-4" />
                                 <span className="whitespace-nowrap">Télécharger mon CV</span>
                             </a>
@@ -65,7 +65,7 @@ export const HeroBio = () => {
                 <div className="relative">
                     <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl bg-gradient-to-br from-gray-50 to-gray-100">
                         <img
-                            src="/images/img_lassina.png"
+                            src="/images/PXL_20231120_102437906.MP.jpg"
                             alt="Developer portrait"
                             className="w-full h-full object-cover object-center"
                         />
